@@ -24,6 +24,10 @@ Enkele belangrijke kenmerken en concepten van Remix zijn:
 
 Remix heeft populariteit verworven in de webontwikkelaarsgemeenschap vanwege zijn ontwikkelaarsvriendelijke aanpak, prestatie-optimalisaties en flexibiliteit. Het is een goede keuze voor het bouwen van moderne webapplicaties die server-side rendering, routering en gegevensophaling vereisen.
 
+Hier een goede crash course voor het framework aangezien ik niet ver kwam met de handleiding:
+
+https://www.youtube.com/watch?v=RBYJTop1e-g&ab_channel=Academind
+
 # User Experience
 
 ### **Snelheid en Prestaties**
@@ -36,4 +40,34 @@ Zorg ervoor dat je webpagina's goed reageren op verschillende schermformaten en 
 Remix stimuleert het gebruik van semantische HTML-elementen en biedt ondersteuning voor het implementeren van toegankelijke webpagina's. Ontwikkelaars kunnen ook speciale aandacht besteden aan toegankelijkheid bij het bouwen van componenten.
 
 ### **Foutafhandeling**
-Remix maakt het mogelijk om aangepaste foutpagina's te maken voor verschillende soorten fouten, waaronder 404-fouten, waardoor gebruikers een duidelijke foutmelding ontvangen in plaats van een standaardfoutpagina.
+Remix maakt het mogelijk om aangepaste foutpagina's te maken voor verschillende soorten fouten, waaronder 404-fouten, waardoor gebruikers een duidelijke foutmelding ontvangen in plaats van een standaard foutpagina.
+
+
+
+# Developer experience
+
+Documentatie & installatie: https://remix.run/docs/en/main/start/quickstart
+
+### **Scherpe ontwikkelingscycli**
+Remix biedt een snel feedbackmechanisme voor ontwikkelaars. Met server-side rendering (SSR) kun je wijzigingen in realtime bekijken, wat de ontwikkeling versnelt.
+
+### **Declaratieve routing**
+Remix heeft een declaratieve routingbenadering waarmee ontwikkelaars duidelijke en leesbare routeconfiguraties kunnen definiëren.
+
+### **Integratie met React**
+Als je bekend bent met React, zul je je snel thuis voelen in Remix, aangezien het is gebaseerd op React. Dit vergemakkelijkt de overgang voor React-ontwikkelaars.
+
+### **Data Loading**
+Remix biedt een gestructureerde manier om gegevens te laden voor pagina's, waardoor ontwikkelaars gemakkelijk gegevens kunnen ophalen en aan hun componenten kunnen doorgeven.
+
+### **Code Splitting**
+Remix ondersteunt automatische code splitting, waardoor ontwikkelaars zich minder zorgen hoeven te maken over bundeloptimalisaties en prestatieverbeteringen.
+
+### **Ontwikkelingstools**
+Remix heeft een set ontwikkelingstools, zoals Remix Run, waarmee ontwikkelaars de ontwikkeling, het bouwen en het testen van hun applicaties kunnen stroomlijnen.
+
+### **Documentatie en gemeenschap**
+Een goede documentatie en een actieve gemeenschap zijn essentieel voor een positieve DevEx. Remix heeft inspanningen geleverd om gedocumenteerd te worden en een groeiende gemeenschap van ontwikkelaars aan te trekken. Ik heb zelf even gekeken naar de documentatie en ik werkte wel dat de documentatie wat uitgebreider kon en er essentiële delen niet in stonden.
+
+
+
