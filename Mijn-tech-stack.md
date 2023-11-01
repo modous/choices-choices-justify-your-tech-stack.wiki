@@ -1,6 +1,10 @@
 Welcome to the choices-choices-justify-your-tech-stack wiki!
 
 
+<img width="1034" alt="image" src="https://github.com/modous/choices-choices-justify-your-tech-stack/assets/34092733/1b784bac-6e5a-4d8e-8dfe-c6ecad0aa3ff">
+
+Ik heb een presentatie in de klas gehouden over de user experience, developer experience en content management experience van Remix en Payload.
+
 ### Remix
 Remix is een full-stack webframework voor het bouwen van moderne webapplicaties. Het is gemaakt om het proces van het bouwen van webapplicaties te vereenvoudigen door een reeks conventies en tools voor ontwikkelaars te bieden. Remix is ontworpen om flexibel te zijn, waardoor ontwikkelaars hun voorkeurstechnologieën kunnen kiezen voor verschillende delen van hun applicatie, terwijl ze nog steeds profiteren van de structuur en functies van Remix.
 
